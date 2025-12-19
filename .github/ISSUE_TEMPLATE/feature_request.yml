@@ -1,0 +1,33 @@
+name: ✨ Feature Request / Propozycja funkcji
+description: Suggest a new feature / Zaproponuj nową funkcję
+title: "[FEATURE]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your idea! You can write in English or Polish.
+        Dziękujemy za pomysł! Możesz pisać po angielsku lub polsku.
+
+  - type: textarea
+    id: feature
+    attributes:
+      label: What feature do you want? / Jakiej funkcji potrzebujesz?
+      description: Describe the feature / Opisz funkcję
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why do you need it? / Po co Ci to?
+      description: What problem does it solve? / Jaki problem to rozwiąże?
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example (optional) / Przykład (opcjonalnie)
+      description: Show how it would work / Pokaż jak by to działało
+      render: text

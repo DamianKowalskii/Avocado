@@ -1,0 +1,51 @@
+name: 🐛 Bug Report / Zgłoszenie błędu
+description: Report a bug / Zgłoś błąd
+title: "[BUG]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! You can write in English or Polish.
+        Dziękujemy za zgłoszenie! Możesz pisać po angielsku lub polsku.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / Co się stało?
+      description: Describe the bug / Opisz błąd
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce? / Jak odtworzyć?
+      placeholder: |
+        1. Open Avocado / Otwórz Avocado
+        2. Write this code... / Napisz ten kod...
+        3. See error / Zobacz błąd
+    validations:
+      required: true
+
+  - type: textarea
+    id: code
+    attributes:
+      label: Code (if needed) / Kod (jeśli potrzebny)
+      render: text
+
+  - type: input
+    id: version
+    attributes:
+      label: Avocado Version / Wersja
+      placeholder: e.g. 1.0.1.3
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: OS / System
+      placeholder: Windows 11, Windows 10...
+    validations:
+      required: true
