@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 Documentation / Dokumentacja
+    url: https://doc.avocado-code.com/
+    about: Read the docs / Przeczytaj dokumentację
+  - name: 🌐 Website / Strona
+    url: https://avocado-code.com/
+    about: Official website / Oficjalna strona
